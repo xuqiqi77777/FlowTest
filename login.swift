@@ -4,4 +4,6 @@ import UIKit
 class LoginController: UIViewController {
     let release: Int
     let release1: Int
+    
+    let hotfix: Int
 }
