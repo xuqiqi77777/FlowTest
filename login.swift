@@ -14,4 +14,5 @@ class LoginController: UIViewController {
     let login2: Int
     
     let register3_update: Int
+    let login3: Int
 }
