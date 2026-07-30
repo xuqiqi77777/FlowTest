@@ -6,4 +6,8 @@ class LoginController: UIViewController {
     let release1: Int
     
     let hotfix: Int
+    
+    
+    let register_update: Int
+    
 }
