@@ -11,5 +11,6 @@ class LoginController: UIViewController {
     let register_update: Int
     
     let register2_update: Int
+    let login2: Int
     
 }
